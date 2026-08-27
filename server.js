@@ -19,7 +19,7 @@ const server =
         runtime:
           "node",
         version:
-          "1.0.0",
+          "1.1.0",
         path:
           req.url,
         timestamp:
